@@ -31,7 +31,7 @@ Precisa de Windows 10 ou 11, 64 bits.
 
 ## Atualizações
 
-O Noxen procura a versão nova ao abrir e a cada 6 horas. Ele baixa sozinho e instala quando você não está usando, com o jogo e as janelas dele fechados. Se preferir na hora, clique em **Atualizar** no topo do Noxen. Ficou um tempo sem abrir? Ele vai direto para a versão mais nova.
+O Noxen procura a versão nova ao abrir e a cada 6 horas. Ele baixa sozinho e instala quando você não está usando, com o jogo e as janelas dele fechados. Se preferir na hora, clique no botão da versão nova no Noxen, ou em **Atualizar agora** na aba Sobre. Ficou um tempo sem abrir? Ele vai direto para a versão mais nova.
 
 ## Privacidade e limites
 
