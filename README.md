@@ -51,4 +51,4 @@ Noxen is a hub and overlay for Path of Exile 2 on Windows: a leveling guide that
 
 ---
 
-O Noxen não é afiliado à Grinding Gear Games. Path of Exile 2 e todos os nomes, textos, dados e imagens do jogo são dela.
+O Noxen não é afiliado à Grinding Gear Games nem endossado por ela de forma alguma. (This product isn't affiliated with or endorsed by Grinding Gear Games in any way.) Path of Exile 2 e todos os nomes, textos, dados e imagens do jogo são dela.
