@@ -22,12 +22,18 @@ Precisa de Windows 10 ou 11, 64 bits.
 
 ## O que ele faz
 
-- **Guia de leveling** dos atos 1 a 4, mapa a mapa, numa barrinha por cima do jogo que avança sozinha enquanto você joga. No app, os bônus permanentes e o tempo de cada ato.
+- **Guia de leveling** dos atos 1 a 6, mapa a mapa, numa barrinha por cima do jogo que avança sozinha enquanto você joga. No app, os bônus permanentes e o tempo de cada ato.
 - **Preço de item** com `Ctrl+D` sobre o item, em inglês ou português, direto do trade oficial e do poe.ninja.
+- **Busca ao vivo**: um aviso por cima do jogo quando aparece um anúncio novo numa busca do trade.
+- **Minha build**: siga uma build etapa por etapa, com as gemas, a árvore e os itens.
+- **Upgrades**: compare um item com a sua build no Path of Building que você já tem e busque melhorias no trade.
+- **Expedição**: compare as regiões do mar pelos Boatos da Ilha e veja o que cada ilha e cada vestígio dão.
+- **Craft**: um simulador para treinar sem gastar nada, e a Forja da liga.
+- **Anoint**: a receita, o custo e o que dá para fazer com as emoções que você tem.
 - **Regex** para vendedor, pedras-guia, tábuas e relíquias, com favoritos que você cola no jogo.
 - **Filtro de itens** a partir do NeverSink, com editor por categoria.
 - **Builds** do Mobalytics e do maxroll mandadas direto para o Build Planner do jogo.
-- **Economia**: os preços do poe.ninja dentro do app.
+- **Economia**: os preços do poe.ninja dentro do app, com alertas.
 
 ## Atualizações
 
@@ -35,8 +41,9 @@ O Noxen procura a versão nova ao abrir e a cada 6 horas. Ele baixa sozinho e in
 
 ## Privacidade e limites
 
-- Sem conta, sem servidor do Noxen e sem telemetria.
-- Não entra na sua conta do Path of Exile, não lê a memória do jogo e não automatiza nada: cada atalho faz uma única ação.
+- Sem conta do Noxen, sem servidor e sem telemetria.
+- A conta do site de trade é opcional: você entra na página oficial, o Noxen não vê a sua senha e guarda só a sessão, cifrada pelo Windows.
+- Não lê a memória do jogo e não automatiza nada: cada atalho faz uma única ação.
 - O que ele lê, grava e acessa na internet está na aba **Sobre** do app.
 
 ## Problemas
@@ -47,7 +54,7 @@ Fale com o Thor na live. Se ele pedir, copie o relatório em **Ajustes → Diagn
 
 ### English
 
-Noxen is a hub and overlay for Path of Exile 2 on Windows: a leveling guide that follows you through acts 1 to 4, item prices with `Ctrl+D`, regex for vendors, waystones, tablets and relics, a loot filter editor based on NeverSink, builds sent straight to the in-game Build Planner, and poe.ninja prices. [Download it here](https://github.com/ThorMyth/noxen-download/releases/latest/download/Noxen-setup.exe). If Windows says it protected your PC, click **More info** and then **Run anyway**. Noxen updates itself, and the app can be switched to English in its settings.
+Noxen is a hub and overlay for Path of Exile 2 on Windows: a leveling guide that follows you through acts 1 to 6, item prices with `Ctrl+D`, live trade searches, upgrades for your build, Expedition, crafting and anoint tools, regex for vendors, waystones, tablets and relics, a loot filter editor based on NeverSink, builds sent straight to the in-game Build Planner, and poe.ninja prices. [Download it here](https://github.com/ThorMyth/noxen-download/releases/latest/download/Noxen-setup.exe). If Windows says it protected your PC, click **More info** and then **Run anyway**. Noxen updates itself, and the app can be switched to English in its settings.
 
 ---
 
