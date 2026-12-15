@@ -27,7 +27,7 @@ Precisa de Windows 10 ou 11, 64 bits.
 - **Busca ao vivo**: um aviso por cima do jogo quando aparece um anúncio novo numa busca do trade.
 - **Minha build**: siga uma build etapa por etapa, com as gemas, a árvore e os itens.
 - **Upgrades**: compare um item com a sua build no Path of Building que você já tem e busque melhorias no trade.
-- **Expedição**: compare as regiões do mar pelos Boatos da Ilha e veja o que cada ilha e cada vestígio dão.
+- **Expedição**: compare as regiões do mar pelos Boatos da Ilha e veja o que cada ilha e cada vestígio dão. No jogo, `Ctrl+G` mostra quanto vale cada linha do vestígio aberto.
 - **Craft**: um simulador para treinar sem gastar nada, e a Forja da liga.
 - **Anoint**: a receita, o custo e o que dá para fazer com as emoções que você tem.
 - **Regex** para vendedor, pedras-guia, tábuas e relíquias, com favoritos que você cola no jogo.
