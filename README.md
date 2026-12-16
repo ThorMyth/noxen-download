@@ -29,10 +29,12 @@ Precisa de Windows 10 ou 11, 64 bits.
 - **Upgrades**: compare um item com a sua build no Path of Building que você já tem e busque melhorias no trade.
 - **Expedição**: compare as regiões do mar pelos Boatos da Ilha e veja o que cada ilha e cada vestígio dão. No jogo, `Ctrl+G` mostra quanto vale cada linha do vestígio aberto.
 - **Ritual**: com a janela do ritual aberta, `Ctrl+G` lista os itens que mais valem, de 5 a 10.
-- **Craft**: um simulador para treinar sem gastar nada, e a Forja da liga.
+- **Stash e Profit**: com uma aba do baú aberta, `Ctrl+B` diz quanto ela vale. No app, o valor do baú na liga, o que você tem à venda e o lucro por hora de cada sessão de farm.
+- **Pedras-guia**: o `Ctrl+D` numa pedra-guia diz se vale correr o mapa com a sua build, e o app monta a busca do baú sem os mods que você não corre.
+- **Craft**: um simulador para treinar sem gastar nada, com runas, qualidade e corrupção, e a Forja da liga.
 - **Anoint**: a receita, o custo e o que dá para fazer com as emoções que você tem.
 - **Regex** para vendedor, pedras-guia, tábuas e relíquias, com favoritos que você cola no jogo.
-- **Filtro de itens** a partir do NeverSink, com editor por categoria.
+- **Filtro de itens** a partir do NeverSink, com editor por categoria, que acompanha sozinho as versões novas.
 - **Builds** do Mobalytics e do maxroll mandadas direto para o Build Planner do jogo.
 - **Economia**: os preços do poe.ninja dentro do app, com alertas.
 
