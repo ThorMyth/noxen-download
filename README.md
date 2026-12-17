@@ -31,7 +31,7 @@ Precisa de Windows 10 ou 11, 64 bits.
 - **Ritual**: com a janela do ritual aberta, `Ctrl+G` lista os itens que mais valem, de 5 a 10.
 - **Stash e Profit**: com uma aba do baú aberta, `Ctrl+B` diz quanto ela vale. No app, o valor do baú na liga, o que você tem à venda e o lucro por hora de cada sessão de farm.
 - **Pedras-guia**: o `Ctrl+D` numa pedra-guia diz se vale correr o mapa com a sua build, e o app monta a busca do baú sem os mods que você não corre.
-- **Craft**: um simulador para treinar sem gastar nada, com runas, qualidade e corrupção, e a Forja da liga.
+- **Craft**: um simulador para treinar sem gastar nada, numa base ou num item seu colado do jogo, com runas, qualidade e corrupção, e a Forja da liga.
 - **Anoint**: a receita, o custo e o que dá para fazer com as emoções que você tem.
 - **Regex** para vendedor, pedras-guia, tábuas e relíquias, com favoritos que você cola no jogo.
 - **Filtro de itens** a partir do NeverSink, com editor por categoria, que acompanha sozinho as versões novas.
