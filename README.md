@@ -8,7 +8,7 @@ Hub e overlay para **Path of Exile 2** no Windows, feito pelo Thor para ele, os 
 
 ### [⬇ Baixar o Noxen para Windows](https://github.com/ThorMyth/noxen-download/releases/latest/download/Noxen-setup.exe)
 
-Esse link sempre baixa a versão mais nova. Depois de instalado, o Noxen se atualiza sozinho.
+Esse link sempre baixa a versão mais nova. Depois de instalado, o Noxen avisa quando sai uma versão nova.
 
 ## Instalar
 
@@ -40,7 +40,7 @@ Precisa de Windows 10 ou 11, 64 bits.
 
 ## Atualizações
 
-O Noxen procura a versão nova ao abrir e a cada 6 horas. Ele baixa sozinho e instala quando você não está usando, com o jogo e as janelas dele fechados. Se preferir na hora, clique no botão da versão nova no Noxen, ou em **Atualizar agora** na aba Sobre. Ficou um tempo sem abrir? Ele vai direto para a versão mais nova.
+Quando você abre o Noxen, ele procura a versão nova e mostra uma mensagem com o que entrou. Clique em **Atualizar agora** e ele baixa, fecha e volta sozinho na versão nova. Prefere deixar para depois? Feche a mensagem: o botão verde fica no canto de baixo do menu, e ela volta na próxima vez que você abrir. Nada é instalado sem você aceitar. Ficou um tempo sem abrir? Ele vai direto para a versão mais nova.
 
 ## Privacidade e limites
 
